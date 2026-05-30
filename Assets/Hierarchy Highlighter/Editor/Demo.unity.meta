@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: e4635f60264b38a429a7e97f274411a2
+DefaultImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 318139
+  packageName: Hierarchy Highlighter
+  packageVersion: 1.0
+  assetPath: Assets/Hierarchy Highlighter/Editor/Demo.unity
+  uploadId: 756968
